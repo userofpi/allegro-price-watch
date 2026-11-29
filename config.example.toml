@@ -1,0 +1,24 @@
+# Skopiuj do config.toml i dopasuj. Sekrety NIE ida tutaj, tylko do zmiennych srodowiskowych.
+
+# Co ile sekund sprawdzac wszystkie [[watch]] (minimum 60). 300 = co 5 minut.
+interval_seconds = 300
+
+[[watch]]
+name = "RX 9070 XT Pulse"
+phrase = "Sapphire RX 9070 XT Pulse"
+price_min = 2500        # ponizej tego zwykle akcesoria albo podejrzane oferty
+price_max = 3600
+# Kazde z tych slow musi byc w tytule (bez rozrozniania wielkosci liter).
+require_words = ["9070 xt", "pulse"]
+# Zadne z tych slow nie moze byc w tytule.
+exclude_words = ["uszkodz", "pudelko", "pudełko", "backplate", "wentylator"]
+# Tylko sprzedawcy-firmy (pole seller.company z API).
+require_company = true
+# require_super_seller = true
+# seller_logins = ["login-sprzedawcy"]   # tylko ci sprzedawcy
+# category_id = "260019"                   # id kategorii z Allegro (opcjonalnie)
+
+# Dodatkowe filtry API (zaleza od kategorii; id i wartosci zwraca pole "filters" w odpowiedzi).
+# Ponizej: Stan = nowe.
+[watch.filters]
+"parameter.11323" = "11323_1"

@@ -1,0 +1,10 @@
+config.toml
+state.json
+.state-*.json
+.env
+__pycache__/
+*.pyc
+.venv/
+dist/
+*.egg-info/
+.ruff_cache/
