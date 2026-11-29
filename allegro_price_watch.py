@@ -23,7 +23,7 @@ from dataclasses import dataclass
 from decimal import Decimal, InvalidOperation
 from pathlib import Path
 
-__version__ = "0.1.0"
+__version__ = "1.0.0"
 
 ENVIRONMENTS = {
     "production": {
@@ -39,7 +39,8 @@ ENVIRONMENTS = {
 }
 ACCEPT = "application/vnd.allegro.public.v1+json"
 WEBHOOK_PREFIX = "https://discord.com/api/webhooks/"
-USER_AGENT = f"allegro-price-watch/{__version__} (+https://github.com/userofpi/allegro-price-watch)"
+# Identyfikator aplikacji zgloszony w Allegro; wysylany w kazdym zapytaniu.
+USER_AGENT = f"MKBOOST/{__version__} (+https://github.com/userofpi/allegro-price-watch)"
 TIMEOUT_S = 20
 MAX_BYTES = 5_000_000
 MIN_INTERVAL_S = 60

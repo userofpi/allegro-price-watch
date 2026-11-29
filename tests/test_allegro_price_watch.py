@@ -177,6 +177,10 @@ class MessageTests(unittest.TestCase):
 
 
 class HttpTests(unittest.TestCase):
+    def test_user_agent_matches_registration(self):
+        self.assertEqual(apw.USER_AGENT,
+                         "MKBOOST/1.0.0 (+https://github.com/userofpi/allegro-price-watch)")
+
     def test_rejects_plain_http_and_foreign_hosts(self):
         hosts = frozenset({"api.allegro.pl"})
         for url in ("http://api.allegro.pl/offers/listing",

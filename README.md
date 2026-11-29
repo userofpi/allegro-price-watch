@@ -54,6 +54,7 @@ https://allegro.pl/oferta/1234567890
 | | |
 |---|---|
 | Zasoby | `POST /auth/oauth/token` (client_credentials), `GET /offers/listing` |
+| User-Agent | `MKBOOST/1.0.0 (+https://github.com/userofpi/allegro-price-watch)` w każdym zapytaniu |
 | Typ tokenu | token aplikacji (`bearer-token-for-application`); brak dostępu do danych żadnego konta |
 | Częstotliwość | 1 zapytanie na obserwowany produkt na cykl; domyślnie co 5 min, czyli 288 zapytań na dobę na produkt |
 | Ograniczenia ruchu | minimum 60 s między cyklami; po HTTP 429 przerwa co najmniej 15 min; jeden nowy token po HTTP 401 |
